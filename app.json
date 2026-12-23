@@ -1,0 +1,1 @@
+{"name": "Sky Machines", "short_name": "Sky Machines", "start_url": "./", "display": "fullscreen", "orientation": "landscape", "background_color": "#6bbdf2", "theme_color": "#6bbdf2", "icons": [{"src": "index.icon.png", "sizes": "512x512", "type": "image/png"}]}
