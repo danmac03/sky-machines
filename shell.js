@@ -86,8 +86,8 @@ window.skyMachines = (() => {
 		// can install but makes no offer now (it was closed before, or the game is installed): its own menu still can;
 		// "": nothing to offer
 		state: () => {
+			if (offer) return "ready"; // first of all, as in Elf Hockey: also when the browser fills the whole screen
 			if (asApp() || done) return "";
-			if (offer) return "ready";
 			if (apple) return "apple";
 			return waited && "onbeforeinstallprompt" in window ? "menu" : "";
 		},
